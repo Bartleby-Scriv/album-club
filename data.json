@@ -1,0 +1,166 @@
+{
+ "group": "Album Club",
+ "members": [
+  "Charlie",
+  "Tim",
+  "Dave",
+  "Logan"
+ ],
+ "weeks": [
+  {
+   "date": "2026-10-06",
+   "picker": "Logan",
+   "album": "Fugue State",
+   "artist": "Vulfpeck",
+   "year": "",
+   "url": "https://open.spotify.com/album/1aSqhdkqxOuWYWjK9kBye4",
+   "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a48d6f5911b412d2567446be",
+   "ratings": []
+  },
+  {
+   "date": "2026-10-13",
+   "picker": "Charlie",
+   "album": "Dead Man's Party",
+   "artist": "Oingo Boingo",
+   "year": "",
+   "url": "",
+   "art": "",
+   "ratings": []
+  },
+  {
+   "date": "2026-10-20",
+   "picker": "Tim",
+   "album": "No Need To Argue (2025 Remastered)",
+   "artist": "The Cranberries",
+   "year": "",
+   "url": "https://open.spotify.com/album/6E2UIe7qUVYi6v2fVbGddX",
+   "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0220a28883cdd0fc7d5f85a9a9",
+   "ratings": []
+  },
+  {
+   "date": "2026-10-27",
+   "picker": "Dave",
+   "album": "Heavy Is The Crown",
+   "artist": "Anderson .Paak",
+   "year": "",
+   "url": "https://open.spotify.com/album/1pbMoqpMgCyjPefcJ9PKdq",
+   "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e9c1b191c7e4b2f85e6431e8",
+   "ratings": []
+  },
+  {
+   "date": "2026-11-03",
+   "picker": "Logan",
+   "album": "The Car",
+   "artist": "Arctic Monkeys",
+   "year": "",
+   "url": "https://open.spotify.com/album/2GROf0WKoP5Er2M9RXVNNs",
+   "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0207823ee6237208c835802663",
+   "ratings": []
+  },
+  {
+   "date": "2026-11-10",
+   "picker": "Charlie",
+   "album": "Broken Star",
+   "artist": "The Broadways",
+   "year": "",
+   "url": "https://open.spotify.com/album/6acAcgFRm3U1H3glwINWLZ",
+   "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0268ff868ef20dc7e6293b4b97",
+   "ratings": []
+  },
+  {
+   "date": "2026-11-17",
+   "picker": "Tim",
+   "album": "Kill The Crackle",
+   "artist": "Moon Owl's Mages",
+   "year": "",
+   "url": "https://open.spotify.com/album/61cmaicUNMEc76xWUnaIye",
+   "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02ed8ce3ea040dedfbb112d5d8",
+   "ratings": []
+  },
+  {
+   "date": "2026-11-24",
+   "picker": "Dave",
+   "album": "Going Up",
+   "artist": "The Rah Band",
+   "year": "",
+   "url": "https://open.spotify.com/album/0TGYRrYo4CbhYX6ktuv75f",
+   "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02777be0adc315d87130c1e211",
+   "ratings": []
+  },
+  {
+   "date": "2026-12-01",
+   "picker": "Logan",
+   "album": "Costello Music",
+   "artist": "The Fratellis",
+   "year": "",
+   "url": "https://open.spotify.com/album/6R6pjR9ocMYuqSuNx5e4mg",
+   "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0290b7c466e878862b5a9cece3",
+   "ratings": []
+  },
+  {
+   "date": "2026-12-08",
+   "picker": "Charlie",
+   "album": "WWE: You Can't See Me",
+   "artist": "WWE",
+   "year": "",
+   "url": "https://open.spotify.com/album/4TPjNZP6IjwuOzDnqT5QAX",
+   "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02efd730071a8c3333c605c202",
+   "ratings": []
+  },
+  {
+   "date": "2026-12-15",
+   "picker": "Tim",
+   "album": "Helplessness Blues",
+   "artist": "Fleet Foxes",
+   "year": "",
+   "url": "https://open.spotify.com/album/7D0rCfJjFj9x0bdgRKtvzb",
+   "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0275ff22a37b0cc0381d11c2c1",
+   "ratings": []
+  },
+  {
+   "date": "2026-12-22",
+   "picker": "Dave",
+   "album": "XMAS MASSACRE",
+   "artist": "Cookin Soul",
+   "year": "",
+   "url": "https://open.spotify.com/album/3dcXVyzSpLWaEVWjUQQpAi",
+   "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0270f4dc260c3325b53185d6d9",
+   "ratings": []
+  }
+ ],
+ "upcoming": [
+  {
+   "date": "2026-12-29",
+   "picker": "Logan"
+  },
+  {
+   "date": "2027-01-05",
+   "picker": "Charlie"
+  },
+  {
+   "date": "2027-01-12",
+   "picker": "Tim"
+  },
+  {
+   "date": "2027-01-19",
+   "picker": "Dave"
+  },
+  {
+   "date": "2027-01-26",
+   "picker": "Logan"
+  },
+  {
+   "date": "2027-02-02",
+   "picker": "Charlie"
+  },
+  {
+   "date": "2027-02-09",
+   "picker": "Tim"
+  },
+  {
+   "date": "2027-02-16",
+   "picker": "Dave"
+  }
+ ],
+ "suggestions": []
+}
