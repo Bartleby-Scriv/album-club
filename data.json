@@ -126,13 +126,19 @@
    "url": "https://open.spotify.com/album/3dcXVyzSpLWaEVWjUQQpAi",
    "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0270f4dc260c3325b53185d6d9",
    "ratings": []
+  },
+  {
+   "date": "2026-12-29",
+   "picker": "Logan",
+   "album": "Yatta!",
+   "artist": "Yin Yin",
+   "year": "",
+   "url": "https://open.spotify.com/album/14miHHQBXPPlt61Ax0SK2W",
+   "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e029de2f98369ae09423aafbd06",
+   "ratings": []
   }
  ],
  "upcoming": [
-  {
-   "date": "2026-12-29",
-   "picker": "Logan"
-  },
   {
    "date": "2027-01-05",
    "picker": "Charlie"
@@ -160,6 +166,10 @@
   {
    "date": "2027-02-16",
    "picker": "Dave"
+  },
+  {
+   "date": "2027-02-23",
+   "picker": "Logan"
   }
  ]
 }
